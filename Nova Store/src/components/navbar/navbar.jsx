@@ -16,7 +16,7 @@ function App() {
   return (
     <nav className="navbar">
 
-      <div className="logo">MyWebsite</div>
+      <div className="logo">Stop Watch</div>
 
       <div className={`nav-links ${menuOpen ? "active" : ""}`}>
         <a href="#" onClick={closeMenu}>Home</a>

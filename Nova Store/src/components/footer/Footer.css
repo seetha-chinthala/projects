@@ -3,8 +3,8 @@ footer {
 }
 
 .footer {
-    background: linear-gradient(135deg, #4f46e5, #6366f1);
-    color: white;
+    background: aquamarine;
+    color: black;
     text-align: center;
     padding: 18px;
     font-size: 16px;
@@ -15,5 +15,5 @@ footer {
 }
 
 .footer:hover {
-    background: linear-gradient(135deg, #4338ca, #5b5bd6);
+    background: aquamarine;
 }

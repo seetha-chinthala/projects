@@ -1,41 +1,117 @@
+/* Full page layout */
+
+html,
 body {
     margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
 }
 
-.container {
-    height: 100vh;
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Main content grows */
+
+.main-content {
+    flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
-    background: #f3f4f6;
+    background-color: #111;
 }
 
-.counter-box {
-    background: white;
-    padding: 40px;
-    border-radius: 15px;
+
+/* Stopwatch container */
+
+.container {
     text-align: center;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    padding: 20px;
 }
 
-.counter-box h2 {
+
+/* Title */
+
+.title {
     font-size: 40px;
-    margin: 20px 0;
+    margin-bottom: 30px;
+    color: aquamarine;
 }
+
+
+/* Timer display */
+
+.timer {
+    font-size: 50px;
+    background: #111;
+    color: #f1edf6;
+    padding: 20px 40px;
+    border-radius: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+
+/* Buttons */
 
 .buttons button {
-    margin: 8px;
-    padding: 10px 18px;
+    padding: 12px 22px;
+    margin: 10px;
+    font-size: 18px;
     border: none;
-    border-radius: 10px;
-    font-size: 16px;
+    border-radius: 8px;
     cursor: pointer;
-    background: #4f46e5;
     color: white;
-    transition: 0.3s;
 }
 
-.buttons button:hover {
-    background: #4338ca;
+.start {
+    background: #28a745;
+}
+
+.stop {
+    background: #dc3545;
+}
+
+.reset {
+    background: #007bff;
+}
+
+.time-input {
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 25px;
+    width: 220px;
+    text-align: center;
+}
+
+.timer {
+    font-size: 50px;
+    background: #111;
+    color: #00ffae;
+    padding: 20px 40px;
+    border-radius: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+
+/* -------- Responsive Design -------- */
+
+@media (max-width: 600px) {
+    .title {
+        font-size: 28px;
+    }
+    .timer {
+        font-size: 32px;
+        padding: 15px 25px;
+    }
+    .buttons button {
+        font-size: 15px;
+        padding: 10px 16px;
+        margin: 6px;
+    }
 }
